@@ -2,9 +2,9 @@
 
 # Uthpala Liyanage
 
-### Senior Software Engineer · Technical Leadership · Software Architecture
+### Technical Leadership · Software Architecture · Enterprise Engineering
 
-**Enterprise Java & Spring Boot · Distributed Systems · SDK & Platform Engineering · Generative AI**
+**Java & Spring Boot · Distributed Systems · Platform & SDK Engineering · Generative AI**
 
 I design, build, modernize, and deliver software—from enterprise platforms and distributed backends to business applications, intelligent systems, and cross-platform products.
 
