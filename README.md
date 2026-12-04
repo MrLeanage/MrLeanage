@@ -2,9 +2,9 @@
 
 # Uthpala Liyanage
 
-### Technical Lead · Full-Stack & AI/ML Engineer
+### Senior Software Engineer · Technical Leadership · Software Architecture
 
-**Enterprise Java & Spring Boot · Distributed Systems · Product Engineering · Cloud & DevOps**
+**Enterprise Java & Spring Boot · Distributed Systems · SDK & Platform Engineering · Generative AI**
 
 I design, build, modernize, and deliver software—from enterprise platforms and distributed backends to business applications, intelligent systems, and cross-platform products.
 
@@ -45,13 +45,26 @@ My work combines technical depth with delivery responsibility: designing and int
 - **Generative AI & engineering workflows:** LLM integration and experimentation, AI agents, prompt/context engineering, MCP concepts and workflows, and GitHub Copilot.
 - **Cloud, quality & delivery:** Containerization, CI/CD, testing, cloud environments, production troubleshooting, and root-cause analysis.
 
+## Current Engineering Focus
+
+I undertake freelance and contract engineering engagements and contribute to collaborative enterprise platform and SDK development through [Devzone](https://www.devzone.lk). My current focus is modular architecture, reusable engineering foundations, automated quality gates and dependable software delivery.
+
+| Initiative | Engineering focus |
+| --- | --- |
+| **[Xenon Enterprise Platform](https://xenon.devzone.lk/)** | Ongoing multi-tenant business software platform development, modular services and cross-platform application architecture. |
+| **Xenon Server SDK** | Reusable Python backend infrastructure: standardized APIs, authentication, authorization, database connectivity, transaction management, configuration, exception handling and audit logging. |
+| **Xenon Flutter UI SDK** | Shared UI components, centralized theming and configurable cross-platform application foundations. |
+| **MyXenon Server** | Modular REST API development using FastAPI, SQLAlchemy and Alembic, building on the reusable server SDK. |
+
+Across these initiatives, I apply SOLID principles, design patterns, automated unit and integration testing, static analysis, CI/CD, semantic versioning, release automation and technical documentation. Platform development remains ongoing; not all planned capabilities are commercially available.
+
 ## Experience & Impact
 
 
 ### [Cambio Software Engineering](https://www.cambiogroup.com) — Enterprise Healthcare, Distributed Systems & AI-Assisted Engineering
 
 - Contributed to **COSMIC Nova**, a large-scale enterprise healthcare platform, through backend engineering, distributed system integrations, application modernization, and production support.
-- Worked on **Java 11 → 17 migration**, Spring Framework modernization, transaction-management upgrades, impact analysis, proof-of-concept development, and technical validation.
+- Led technical modernization activities involving **Java 11 → 17 migration**, Spring Framework modernization, transaction-management upgrades, impact analysis, proof-of-concept development, and technical validation.
 - Developed, maintained, and troubleshot **Java/Spring-based backend services, REST APIs, enterprise integrations, and distributed application workflows**.
 - Participated in **early AI adoption initiatives**, exploring and applying LLMs, AI coding agents, and MCP-enabled engineering workflows.
 - Applied **context engineering and AI-assisted development practices**, creating project-specific instructions, coding conventions, repository guidance, and agent-readable documentation to improve AI-generated code quality and consistency.
@@ -71,6 +84,11 @@ My work combines technical depth with delivery responsibility: designing and int
 - Applied modular design, reusable components, and maintainable engineering practices throughout planning, development, testing, and deployment.
 - Explored and implemented applied AI/ML and Python-based intelligent automation capabilities.
 
+### Freelance & Contract Engineering — September 2026 to Present
+
+- Undertake software engineering engagements focused on Java, Spring Boot, Python, microservices, REST APIs and full-stack development.
+- Contribute to collaborative platform and SDK architecture, technical requirements, implementation planning, engineering quality and documentation.
+
 ### Technical Leadership & Delivery
 
 - Supported architecture decisions, technical planning, engineering coordination, and code quality initiatives.
@@ -89,16 +107,16 @@ My work combines technical depth with delivery responsibility: designing and int
 | Area | Technologies & Practices |
 | --- | --- |
 | **Languages** | Java, Kotlin, Python, Dart, TypeScript, JavaScript, PHP, SQL |
-| **Backend** | Spring Boot, Spring Framework, Spring MVC, Hibernate/JPA, J2EE/Jakarta EE, REST APIs, Django, FastAPI, Laravel |
+| **Backend** | Spring Boot, Spring Framework, Spring MVC, Hibernate/JPA, J2EE/Jakarta EE, REST APIs, Django, FastAPI, SQLAlchemy, Alembic, Laravel |
 | **Frontend** | Angular, React, HTML, CSS, JavaScript, TypeScript |
 | **Mobile & Desktop** | Flutter, Android/Kotlin, JavaFX, Python desktop applications |
-| **Databases & Data** | Microsoft SQL Server, MySQL, PostgreSQL, Firebase, SQL/NoSQL concepts |
+| **Databases & Data** | Microsoft SQL Server, MySQL, PostgreSQL, SQLite, Firebase, SQL/NoSQL concepts |
 | **Integration & Messaging** | Microservices, distributed systems, Apache Kafka, Red Hat AMQ, API integrations |
 | **AI/ML & Computer Vision** | TensorFlow, Keras, PyTorch, scikit-learn, OpenCV, CNNs, SVMs, NLP, model training and evaluation |
-| **Generative AI** | LLMs, AI agents, MCP workflows, prompt/context engineering, GitHub Copilot |
+| **Generative AI** | LLMs, AI agents, RAG, MCP workflows, prompt/context engineering, GitHub Copilot |
 | **Cloud & DevOps** | Docker, Kubernetes, AWS, Azure, GCP, Jenkins, GitHub Actions, GitLab CI/CD |
 | **Tools & Platforms** | Git, Maven, Gradle, Linux, JBoss EAP, Apache Tomcat |
-| **Testing & Quality** | JUnit, Mockito, Selenium, SonarQube, k6, unit and integration testing |
+| **Testing & Quality** | JUnit, Mockito, pytest, Ruff, Selenium, SonarQube, k6, unit and integration testing |
 | **Practices** | OOP, SOLID, design patterns, Agile/Scrum, CI/CD, debugging, performance optimization |
 
 > **Depth and breadth:** Enterprise Java and full-stack engineering form my primary professional foundation. Other technologies reflect additional hands-on experience through employment, independent client work, research, and product initiatives; they do not imply equal specialization in every tool.
@@ -109,12 +127,25 @@ My work combines technical depth with delivery responsibility: designing and int
 | --- | --- |
 | **[Cosmic Nova](https://www.cambiogroup.com/our-solutions/cambio-cosmic/)** | Enterprise healthcare platform; Java/Spring engineering, integrations, modernization, and production support. *Proprietary professional work; source code is not published here.* |
 | **[Devzone](https://www.devzone.lk)** | Custom software engineering and business-oriented product initiatives. |
-| **MyXenon / XENON POS** | Business software and POS ecosystem covering retail, pharmacy, and bakery workflows, with multi-location management concepts. *Product initiative; features may be in development.* |
+| **XENON POS Solutions** | Earlier commercial retail and restaurant POS engineering, including billing, inventory, finance, licensing and terminal connectivity. |
 | **Farm Buddy** | Agriculture-focused application and computer-vision research involving CNN-based plant growth-stage classification. |
 | **[Mansek](https://www.mandirisekuritas.co.id)** | Financial/trading-oriented application development. |
 | **Additional client work** | Web, mobile, desktop, integrations, automation, and AI/ML solutions; details shared where confidentiality allows. |
 
 > Some work is proprietary, client-owned, private, or still under development. Public repositories represent selected examples rather than a complete record of professional delivery.
+
+## Independent Technical Research & Prototyping
+
+- **Enterprise Java:** Java 17, Spring Boot, REST APIs and SQL Server prototypes emphasizing modularity, maintainability and enterprise integration.
+- **Autonomous AI agents:** LLM integration, tool orchestration, context management, desktop interaction and intelligent workflow automation.
+- **Multimodal conversational AI:** Voice interaction, speech synthesis, real-time communication and interactive 3D digital human interfaces, including research into avatar animation and lip synchronization.
+- **LLM systems and context engineering:** Local and cloud-based models, RAG, MCP and AI-assisted software engineering.
+
+These are research and prototyping activities, distinct from established production engineering experience.
+
+## Education
+
+**BSc (Hons.) Computer Science and Software Engineering — First Class** · University of Bedfordshire, UK
 
 ## Industries & Business Domains
 
@@ -126,11 +157,11 @@ I value **sound architecture, testability, maintainable code, practical problem-
 
 ## Connect & Collaborate
 
-I collaborate on **enterprise engineering, architecture and modernization, custom business software, backend APIs, integrations, full-stack and mobile applications, and applied AI/ML solutions**.
+Open to senior and technical leadership engineering roles, remote international opportunities, contract engagements and collaborative software development. I collaborate on **enterprise engineering, architecture and modernization, custom business software, backend APIs, integrations, full-stack and mobile applications, and applied AI/ML solutions**.
 
 [**GitHub — @MrLeanage**](https://github.com/MrLeanage) · [**Explore repositories**](https://github.com/MrLeanage?tab=repositories)
 
-<!-- Optional: add verified LinkedIn, professional email, portfolio, and public project/demo URLs here. -->
+[**LinkedIn**](https://www.linkedin.com/in/mrleanage/) · [**Devzone**](https://www.devzone.lk) · [**Xenon**](https://xenon.devzone.lk/)
 
 ---
 
