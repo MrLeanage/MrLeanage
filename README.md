@@ -33,7 +33,7 @@ I design, build, modernize, and deliver software—from enterprise platforms and
 
 I'm a software engineering professional with **nearly 8 years of industry experience** spanning enterprise application engineering, software architecture, technical leadership, and product development. My primary specialization is **Java and Spring-based enterprise systems**, complemented by hands-on work in full-stack, mobile, desktop, cloud, and AI/ML engineering.
 
-My work combines technical depth with delivery responsibility: designing and integrating services, modernizing applications, resolving production issues, reviewing code, mentoring engineers, and collaborating across teams. Alongside enterprise work, I contribute to software products, independent client solutions, and applied research across multiple industries.
+My work combines technical depth with delivery responsibility: designing and integrating services, modernizing applications, resolving production issues, reviewing code, mentoring engineers, and collaborating across teams. Alongside enterprise work, I undertake contract engineering assignments, contribute to collaborative product development, and conduct independent technical research.
 
 ## Areas of Expertise
 
@@ -45,18 +45,18 @@ My work combines technical depth with delivery responsibility: designing and int
 - **Generative AI & engineering workflows:** LLM integration and experimentation, AI agents, prompt/context engineering, MCP concepts and workflows, and GitHub Copilot.
 - **Cloud, quality & delivery:** Containerization, CI/CD, testing, cloud environments, production troubleshooting, and root-cause analysis.
 
-## Current Engineering Focus
+## Current Professional Engineering Assignments — Devzone
 
-I undertake freelance and contract engineering engagements and contribute to collaborative enterprise platform and SDK development through [Devzone](https://www.devzone.lk). My current focus is modular architecture, reusable engineering foundations, automated quality gates and dependable software delivery.
+Since September 2026, I have been undertaking freelance and contract software engineering assignments with [Devzone Software Information Systems](https://www.devzone.lk). My contributions are driven by Devzone's product requirements and assigned engineering tasks, including technical analysis, solution design, implementation, testing, documentation and release activities. The following are selected contributions to Devzone's collaborative product engineering initiatives.
 
-| Initiative | Engineering focus |
+| Assigned project / initiative | Engineering contributions |
 | --- | --- |
-| **[Xenon Enterprise Platform](https://xenon.devzone.lk/)** | Ongoing multi-tenant business software platform development, modular services and cross-platform application architecture. |
-| **Xenon Server SDK** | Reusable Python backend infrastructure: standardized APIs, authentication, authorization, database connectivity, transaction management, configuration, exception handling and audit logging. |
-| **Xenon Flutter UI SDK** | Shared UI components, centralized theming and configurable cross-platform application foundations. |
-| **MyXenon Server** | Modular REST API development using FastAPI, SQLAlchemy and Alembic, building on the reusable server SDK. |
+| **[Xenon Enterprise Platform](https://xenon.devzone.lk/)** | Contributing to ongoing multi-tenant business software platform development, modular services and cross-platform application architecture. |
+| **Xenon Server SDK** | Developing reusable Python backend infrastructure: standardized APIs, authentication, authorization, database connectivity, transaction management, configuration, exception handling and audit logging. |
+| **Xenon Flutter UI SDK** | Developing shared UI components, centralized theming and configurable cross-platform application foundations. |
+| **MyXenon Server** | Implementing modular REST APIs using FastAPI, SQLAlchemy and Alembic, building on the reusable server SDK. |
 
-Across these initiatives, I apply SOLID principles, design patterns, automated unit and integration testing, static analysis, CI/CD, semantic versioning, release automation and technical documentation. Platform development remains ongoing; not all planned capabilities are commercially available.
+In delivering assigned engineering work across these initiatives, I apply SOLID principles, design patterns, automated unit and integration testing, static analysis, CI/CD, semantic versioning, release automation and technical documentation. Platform development remains ongoing; not all planned capabilities are commercially available.
 
 ## Experience & Impact
 
@@ -75,7 +75,7 @@ Across these initiatives, I apply SOLID principles, design patterns, automated u
 - Undertook **Scrum Master responsibilities**, facilitating Agile ceremonies, team coordination, and delivery activities alongside software engineering work.
 
 
-### [Devzone](https://www.devzone.lk) — Software Engineering & Product Development
+### [Devzone](https://www.devzone.lk) — Earlier Software Engineering & Product Development
 
 - Contributed to the **design, architecture, implementation, and delivery** of custom software and business-oriented product initiatives.
 - Worked across backend, frontend, mobile, and desktop engineering with Java, Spring Boot, Python, JavaScript/TypeScript, and Flutter.
@@ -84,10 +84,13 @@ Across these initiatives, I apply SOLID principles, design patterns, automated u
 - Applied modular design, reusable components, and maintainable engineering practices throughout planning, development, testing, and deployment.
 - Explored and implemented applied AI/ML and Python-based intelligent automation capabilities.
 
-### Freelance & Contract Engineering — September 2026 to Present
+### [Devzone Software Information Systems](https://www.devzone.lk) — Senior Software Engineer (Freelance & Contract Engineering)
 
-- Undertake software engineering engagements focused on Java, Spring Boot, Python, microservices, REST APIs and full-stack development.
-- Contribute to collaborative platform and SDK architecture, technical requirements, implementation planning, engineering quality and documentation.
+*September 2026 – Present*
+
+- Undertake assigned software engineering work based on Devzone's product and technical requirements, focusing on Java, Spring Boot, Python, microservices, REST APIs and full-stack development.
+- Contribute to architectural decisions, technical analysis, implementation planning and delivery of enterprise platform and reusable SDK components.
+- Implement and validate assigned features, maintain automated tests and quality checks, and contribute to technical documentation, CI/CD and release processes.
 
 ### Technical Leadership & Delivery
 
@@ -126,7 +129,7 @@ Across these initiatives, I apply SOLID principles, design patterns, automated u
 | Project / Initiative | Scope |
 | --- | --- |
 | **[Cosmic Nova](https://www.cambiogroup.com/our-solutions/cambio-cosmic/)** | Enterprise healthcare platform; Java/Spring engineering, integrations, modernization, and production support. *Proprietary professional work; source code is not published here.* |
-| **[Devzone](https://www.devzone.lk)** | Custom software engineering and business-oriented product initiatives. |
+| **[Devzone](https://www.devzone.lk)** | Professional contributions to assigned custom software engineering and business-oriented product initiatives. |
 | **XENON POS Solutions** | Earlier commercial retail and restaurant POS engineering, including billing, inventory, finance, licensing and terminal connectivity. |
 | **Farm Buddy** | Agriculture-focused application and computer-vision research involving CNN-based plant growth-stage classification. |
 | **[Mansek](https://www.mandirisekuritas.co.id)** | Financial/trading-oriented application development. |
