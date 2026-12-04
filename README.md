@@ -160,7 +160,7 @@ I value **sound architecture, testability, maintainable code, practical problem-
 
 ## Connect & Collaborate
 
-Open to senior and technical leadership engineering roles, remote international opportunities, contract engagements and collaborative software development. I collaborate on **enterprise engineering, architecture and modernization, custom business software, backend APIs, integrations, full-stack and mobile applications, and applied AI/ML solutions**.
+Open to senior and technical leadership engineering roles, remote international opportunities, contract engagements, open-source contributions, and collaborative software development. I welcome opportunities to contribute to open-source projects, particularly in enterprise software, backend frameworks, developer tooling, reusable SDKs, and AI-assisted engineering. I collaborate on **enterprise engineering, architecture and modernization, custom business software, backend APIs, integrations, full-stack and mobile applications, and applied AI/ML solutions**.
 
 [**GitHub — @MrLeanage**](https://github.com/MrLeanage) · [**Explore repositories**](https://github.com/MrLeanage?tab=repositories)
 
