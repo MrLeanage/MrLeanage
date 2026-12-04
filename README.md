@@ -2,9 +2,9 @@
 
 # Uthpala Liyanage
 
-### Technical Lead · Full-Stack & AI/ML Engineer
+### Technical Leadership · Software Architecture · Enterprise Engineering
 
-**Enterprise Java & Spring Boot · Distributed Systems · Product Engineering · Cloud & DevOps**
+**Java & Spring Boot · Distributed Systems · Platform & SDK Engineering · Generative AI**
 
 I design, build, modernize, and deliver software—from enterprise platforms and distributed backends to business applications, intelligent systems, and cross-platform products.
 
@@ -33,7 +33,7 @@ I design, build, modernize, and deliver software—from enterprise platforms and
 
 I'm a software engineering professional with **nearly 8 years of industry experience** spanning enterprise application engineering, software architecture, technical leadership, and product development. My primary specialization is **Java and Spring-based enterprise systems**, complemented by hands-on work in full-stack, mobile, desktop, cloud, and AI/ML engineering.
 
-My work combines technical depth with delivery responsibility: designing and integrating services, modernizing applications, resolving production issues, reviewing code, mentoring engineers, and collaborating across teams. Alongside enterprise work, I contribute to software products, independent client solutions, and applied research across multiple industries.
+My work combines technical depth with delivery responsibility: designing and integrating services, modernizing applications, resolving production issues, reviewing code, mentoring engineers, and collaborating across teams. Alongside enterprise work, I undertake contract software development work, contribute to collaborative product development, and conduct independent technical research.
 
 ## Areas of Expertise
 
@@ -45,13 +45,26 @@ My work combines technical depth with delivery responsibility: designing and int
 - **Generative AI & engineering workflows:** LLM integration and experimentation, AI agents, prompt/context engineering, MCP concepts and workflows, and GitHub Copilot.
 - **Cloud, quality & delivery:** Containerization, CI/CD, testing, cloud environments, production troubleshooting, and root-cause analysis.
 
+## Current Contract Engineering Experience — Devzone
+
+Since September 2026, I have been working on a freelance and contract basis with [Devzone Software Information Systems](https://www.devzone.lk). My contributions are driven by Devzone's product requirements and technical priorities, including technical analysis, solution design, implementation, testing, documentation and release activities. The following are selected contributions to Devzone's collaborative product engineering initiatives.
+
+| Project / initiative | Engineering contributions |
+| --- | --- |
+| **[Xenon Enterprise Platform](https://xenon.devzone.lk/)** | Contributing to ongoing multi-tenant business software platform development, modular services and cross-platform application architecture. |
+| **Xenon Server SDK** | Developing reusable Python backend infrastructure: standardized APIs, authentication, authorization, database connectivity, transaction management, configuration, exception handling and audit logging. |
+| **Xenon Flutter UI SDK** | Developing shared UI components, centralized theming and configurable cross-platform application foundations. |
+| **MyXenon Server** | Implementing modular REST APIs using FastAPI, SQLAlchemy and Alembic, building on the reusable server SDK. |
+
+Across these contracted development initiatives, I apply SOLID principles, design patterns, automated unit and integration testing, static analysis, CI/CD, semantic versioning, release automation and technical documentation. Platform development remains ongoing; not all planned capabilities are commercially available.
+
 ## Experience & Impact
 
 
 ### [Cambio Software Engineering](https://www.cambiogroup.com) — Enterprise Healthcare, Distributed Systems & AI-Assisted Engineering
 
 - Contributed to **COSMIC Nova**, a large-scale enterprise healthcare platform, through backend engineering, distributed system integrations, application modernization, and production support.
-- Worked on **Java 11 → 17 migration**, Spring Framework modernization, transaction-management upgrades, impact analysis, proof-of-concept development, and technical validation.
+- Led technical modernization activities involving **Java 11 → 17 migration**, Spring Framework modernization, transaction-management upgrades, impact analysis, proof-of-concept development, and technical validation.
 - Developed, maintained, and troubleshot **Java/Spring-based backend services, REST APIs, enterprise integrations, and distributed application workflows**.
 - Participated in **early AI adoption initiatives**, exploring and applying LLMs, AI coding agents, and MCP-enabled engineering workflows.
 - Applied **context engineering and AI-assisted development practices**, creating project-specific instructions, coding conventions, repository guidance, and agent-readable documentation to improve AI-generated code quality and consistency.
@@ -62,7 +75,7 @@ My work combines technical depth with delivery responsibility: designing and int
 - Undertook **Scrum Master responsibilities**, facilitating Agile ceremonies, team coordination, and delivery activities alongside software engineering work.
 
 
-### [Devzone](https://www.devzone.lk) — Software Engineering & Product Development
+### [Devzone](https://www.devzone.lk) — Earlier Software Engineering & Product Development
 
 - Contributed to the **design, architecture, implementation, and delivery** of custom software and business-oriented product initiatives.
 - Worked across backend, frontend, mobile, and desktop engineering with Java, Spring Boot, Python, JavaScript/TypeScript, and Flutter.
@@ -70,6 +83,14 @@ My work combines technical depth with delivery responsibility: designing and int
 - Worked on business management platforms, POS applications, custom systems, and SaaS-oriented initiatives.
 - Applied modular design, reusable components, and maintainable engineering practices throughout planning, development, testing, and deployment.
 - Explored and implemented applied AI/ML and Python-based intelligent automation capabilities.
+
+### [Devzone Software Information Systems](https://www.devzone.lk) — Senior Software Engineer (Freelance & Contract Engineering)
+
+*September 2026 – Present*
+
+- Deliver software engineering services on a contract basis in line with Devzone's product and technical requirements, focusing on Java, Spring Boot, Python, microservices, REST APIs and full-stack development.
+- Contribute to architectural decisions, technical analysis, implementation planning and delivery of enterprise platform and reusable SDK components.
+- Implement and validate features in accordance with project requirements, maintain automated tests and quality checks, and contribute to technical documentation, CI/CD and release processes.
 
 ### Technical Leadership & Delivery
 
@@ -89,16 +110,16 @@ My work combines technical depth with delivery responsibility: designing and int
 | Area | Technologies & Practices |
 | --- | --- |
 | **Languages** | Java, Kotlin, Python, Dart, TypeScript, JavaScript, PHP, SQL |
-| **Backend** | Spring Boot, Spring Framework, Spring MVC, Hibernate/JPA, J2EE/Jakarta EE, REST APIs, Django, FastAPI, Laravel |
+| **Backend** | Spring Boot, Spring Framework, Spring MVC, Hibernate/JPA, J2EE/Jakarta EE, REST APIs, Django, FastAPI, SQLAlchemy, Alembic, Laravel |
 | **Frontend** | Angular, React, HTML, CSS, JavaScript, TypeScript |
 | **Mobile & Desktop** | Flutter, Android/Kotlin, JavaFX, Python desktop applications |
-| **Databases & Data** | Microsoft SQL Server, MySQL, PostgreSQL, Firebase, SQL/NoSQL concepts |
+| **Databases & Data** | Microsoft SQL Server, MySQL, PostgreSQL, SQLite, Firebase, SQL/NoSQL concepts |
 | **Integration & Messaging** | Microservices, distributed systems, Apache Kafka, Red Hat AMQ, API integrations |
 | **AI/ML & Computer Vision** | TensorFlow, Keras, PyTorch, scikit-learn, OpenCV, CNNs, SVMs, NLP, model training and evaluation |
-| **Generative AI** | LLMs, AI agents, MCP workflows, prompt/context engineering, GitHub Copilot |
+| **Generative AI** | LLMs, AI agents, RAG, MCP workflows, prompt/context engineering, GitHub Copilot |
 | **Cloud & DevOps** | Docker, Kubernetes, AWS, Azure, GCP, Jenkins, GitHub Actions, GitLab CI/CD |
 | **Tools & Platforms** | Git, Maven, Gradle, Linux, JBoss EAP, Apache Tomcat |
-| **Testing & Quality** | JUnit, Mockito, Selenium, SonarQube, k6, unit and integration testing |
+| **Testing & Quality** | JUnit, Mockito, pytest, Ruff, Selenium, SonarQube, k6, unit and integration testing |
 | **Practices** | OOP, SOLID, design patterns, Agile/Scrum, CI/CD, debugging, performance optimization |
 
 > **Depth and breadth:** Enterprise Java and full-stack engineering form my primary professional foundation. Other technologies reflect additional hands-on experience through employment, independent client work, research, and product initiatives; they do not imply equal specialization in every tool.
@@ -108,13 +129,26 @@ My work combines technical depth with delivery responsibility: designing and int
 | Project / Initiative | Scope |
 | --- | --- |
 | **[Cosmic Nova](https://www.cambiogroup.com/our-solutions/cambio-cosmic/)** | Enterprise healthcare platform; Java/Spring engineering, integrations, modernization, and production support. *Proprietary professional work; source code is not published here.* |
-| **[Devzone](https://www.devzone.lk)** | Custom software engineering and business-oriented product initiatives. |
-| **MyXenon / XENON POS** | Business software and POS ecosystem covering retail, pharmacy, and bakery workflows, with multi-location management concepts. *Product initiative; features may be in development.* |
+| **[Devzone](https://www.devzone.lk)** | Professional contributions to custom software engineering and business-oriented product initiatives. |
+| **XENON POS Solutions** | Earlier commercial retail and restaurant POS engineering, including billing, inventory, finance, licensing and terminal connectivity. |
 | **Farm Buddy** | Agriculture-focused application and computer-vision research involving CNN-based plant growth-stage classification. |
 | **[Mansek](https://www.mandirisekuritas.co.id)** | Financial/trading-oriented application development. |
 | **Additional client work** | Web, mobile, desktop, integrations, automation, and AI/ML solutions; details shared where confidentiality allows. |
 
 > Some work is proprietary, client-owned, private, or still under development. Public repositories represent selected examples rather than a complete record of professional delivery.
+
+## Independent Technical Research & Prototyping
+
+- **Enterprise Java:** Java 17, Spring Boot, REST APIs and SQL Server prototypes emphasizing modularity, maintainability and enterprise integration.
+- **Autonomous AI agents:** LLM integration, tool orchestration, context management, desktop interaction and intelligent workflow automation.
+- **Multimodal conversational AI:** Voice interaction, speech synthesis, real-time communication and interactive 3D digital human interfaces, including research into avatar animation and lip synchronization.
+- **LLM systems and context engineering:** Local and cloud-based models, RAG, MCP and AI-assisted software engineering.
+
+These are research and prototyping activities, distinct from established production engineering experience.
+
+## Education
+
+**BSc (Hons.) Computer Science and Software Engineering — First Class** · University of Bedfordshire, UK
 
 ## Industries & Business Domains
 
@@ -126,11 +160,13 @@ I value **sound architecture, testability, maintainable code, practical problem-
 
 ## Connect & Collaborate
 
-I collaborate on **enterprise engineering, architecture and modernization, custom business software, backend APIs, integrations, full-stack and mobile applications, and applied AI/ML solutions**.
+I welcome opportunities to collaborate on enterprise software engineering, software architecture, platform modernization, open-source development, and emerging AI technologies.
+
+I am open to professional engineering roles, international collaborations, contract engagements, and meaningful contributions to open-source projects.
 
 [**GitHub — @MrLeanage**](https://github.com/MrLeanage) · [**Explore repositories**](https://github.com/MrLeanage?tab=repositories)
 
-<!-- Optional: add verified LinkedIn, professional email, portfolio, and public project/demo URLs here. -->
+[**LinkedIn**](https://www.linkedin.com/in/mrleanage/) · [**Devzone**](https://www.devzone.lk) · [**Xenon**](https://xenon.devzone.lk/)
 
 ---
 
