@@ -24,25 +24,16 @@ My primary specialization is Java and Spring-based enterprise engineering, compl
 
 ## Featured public projects
 
-| Project | Engineering focus |
+| Project | Purpose and engineering focus |
 | --- | --- |
-| [ClaimIQ — Healthcare AI](https://github.com/MrLeanage/claimiq-healthcare-ai) | Healthcare claims review prototype with Java 17, Spring Boot, SQL Server, JWT, React and a Python advisory assessment service. Uses synthetic data; not a clinically or commercially validated system. |
+| [Smart Liquor Shop](https://github.com/MrLeanage/Smart_liquor_shop) | Integrated retail POS and purchase-verification prototype combining JavaFX, Python, Flask, MySQL, YOLO11n, OpenCV and Raspberry Pi hardware. |
+| [ClaimIQ — Healthcare AI](https://github.com/MrLeanage/claimiq-healthcare-ai) | Healthcare claims review prototype using Java 17, Spring Boot, SQL Server, JWT, React and Python advisory assessment. Uses synthetic data; not clinically or commercially validated. |
 | [Kesara — Local AI Desktop Assistant](https://github.com/MrLeanage/kesara-local-ai-desktop-assistant) | Local LLM inference, voice interaction, animated avatar, coding tools and approval-based desktop actions. |
-| [Farm Buddy](https://github.com/MrLeanage/farm_buddy) | Agriculture-focused mobile application and plant growth-stage classification research. |
-| [Smart Liquor Shop](https://github.com/MrLeanage/Smart_liquor_shop) | POS application and applied computer vision project. |
-| [Mansek Desktop](https://github.com/MrLeanage/mansek_desktop) | Financial trading desktop application repository; KotlinFX, MVVM and asynchronous processing experience. |
-| [VRJobRec](https://github.com/MrLeanage/VRJobRec) | Recruitment-oriented project. |
-| [JavaFX SnowFlow](https://github.com/MrLeanage/JavaFXSnowFlow) | JavaFX/FXML snowfall animation example. |
-| [Spring Boot Mock MVC](https://github.com/MrLeanage/mock-mvc-test-app) | Spring Boot controller testing example. |
-
-### Additional public repositories
-
-Earlier applications, prototypes and learning projects:
-
-- **Business applications:** [SalesBuddy Client](https://github.com/MrLeanage/SalesBuddyClient) · [SalesBuddy Server](https://github.com/MrLeanage/SalesBuddyServer) · [iShop supermarket simulation](https://github.com/MrLeanage/iShop) · [ECOM](https://github.com/MrLeanage/ECOM) · [ECOM Web](https://github.com/MrLeanage/ECOM-WEB)
-- **Management applications:** [Library Manager Client](https://github.com/MrLeanage/LibraryManagerClient) · [Library Manager Server](https://github.com/MrLeanage/LibraryManagerServer) · [Room Manager](https://github.com/MrLeanage/Room-Manager)
-- **Mobile & cloud:** [Happy Pet Cloud Functions](https://github.com/MrLeanage/happy-pet-cloud) · [Diet Planner](https://github.com/MrLeanage/diet_planner_mobile_app)
-- **Learning & experiments:** [Deep Learning](https://github.com/MrLeanage/Complete-Deep-Learning) · [JavaFX API Test](https://github.com/MrLeanage/JavFX-API-Test) · [Web Server](https://github.com/MrLeanage/web-server)
+| [Farm Buddy](https://github.com/MrLeanage/farm_buddy) | Academic research prototype supporting Sri Lankan home vegetable gardeners through cultivation guidance and structured plant-health assessment using Flutter and Firebase. |
+| [Mansek Desktop](https://github.com/MrLeanage/mansek_desktop) | Financial trading desktop application; KotlinFX, MVVM and asynchronous processing. |
+| [SGRMS](https://github.com/MrLeanage/SGRMS) | Student grievance management, resolution workflows, communication, feedback and institutional reporting using Java web technologies. |
+| [Joyee](https://github.com/MrLeanage/joyee) | Travel planning mobile prototype with regional cuisine, tour-period, travel-mode and feedback interfaces. |
+| [Library Manager](https://github.com/MrLeanage/LibraryManagerClient) | Distributed JavaFX library management application with [RMI server](https://github.com/MrLeanage/LibraryManagerServer), book discovery, requests and administration. |
 
 [Browse all public repositories →](https://github.com/MrLeanage?tab=repositories)
 
