@@ -60,9 +60,13 @@ Earlier applications, prototypes and learning projects:
 
 [Explore Cambio's public product information](https://www.cambiogroup.com/our-solutions/cambio-cosmic/). Proprietary source code is not published here.
 
-### Devzone Software Information Systems | Contract engineering, September 2026 – Present
+### Devzone Software Information Systems | September 2026 – Present
 
-Contributing to enterprise platform architecture, Python and Java backend engineering, reusable SDKs, cross-platform UI components, automated testing and release processes.
+**Senior Software Engineer — Freelance & Contract Engineering**
+
+Contributing to Devzone's collaborative software engineering initiatives on a project basis, in line with its product requirements and technical priorities. My engineering responsibilities include solution design, Python and Java backend development, reusable SDKs, cross-platform UI components, automated testing and release activities.
+
+Selected contributions to Devzone's product engineering work:
 
 | Initiative | Engineering contributions |
 | --- | --- |
@@ -71,9 +75,13 @@ Contributing to enterprise platform architecture, Python and Java backend engine
 | MyXenon Server | FastAPI, SQLAlchemy, Alembic and modular REST APIs |
 | MyXenon Flutter UI SDK | Shared components, themes and cross-platform application foundations |
 
-[Devzone website](https://www.devzone.lk) · Platform development is ongoing. Private source repositories are not linked.
+[Company website](https://www.devzone.lk) · These are collaborative product engineering contributions. Platform development is ongoing; private source repositories are not linked.
 
-### Earlier engineering & project-based client work
+### Devzone | Earlier software engineering experience
+
+Contributed to the development of commercial POS systems, business management applications and custom software solutions as part of collaborative engineering work.
+
+### Independent project-based client work
 
 Developed commercial POS systems, business management software, web, desktop and mobile applications, integrations and applied AI solutions. Selected work includes XENON POS, financial trading applications and agriculture-focused software. Client engagements are intermittent and project-based.
 
@@ -94,6 +102,6 @@ University of Bedfordshire, UK
 
 Open to Technical Lead, Lead Software Engineer and architecture-focused opportunities, international collaborations and contract engineering.
 
-[LinkedIn](https://www.linkedin.com/in/mrleanage/) · [GitHub](https://github.com/MrLeanage) · [Devzone](https://www.devzone.lk)
+[LinkedIn](https://www.linkedin.com/in/mrleanage/) · [GitHub](https://github.com/MrLeanage) 
 
 > Public repositories represent selected examples of my work, not a complete record of proprietary or client-owned software delivery.
