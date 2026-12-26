@@ -1,22 +1,24 @@
 # Uthpala Liyanage
 
-### Technical Lead | Java & Enterprise Engineering | Full-Stack & AI Platform Engineering
+### Lead Software Engineer | Software Architecture · Web, Desktop & Mobile · AI Engineering
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mrleanage/) [![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292f?style=flat-square&logo=github)](https://github.com/MrLeanage?tab=repositories)
 
-Hands-on technical leader with eight years of software engineering experience, including over two years guiding an 11-member cross-functional Agile team. My work spans enterprise application modernization, solution design, distributed backend services, full-stack development, reusable platforms and engineering delivery.
+Hands-on software engineering professional with eight years of experience designing, developing and modernizing software solutions across healthcare, retail and financial services, including over two years guiding an 11-member cross-functional Agile team.
 
-My primary specialization is Java and Spring-based enterprise engineering, complemented by Python platform development, AI-assisted engineering and independent research into agentic systems.
+My work spans software architecture, enterprise systems, distributed backend services, web, desktop and mobile applications, reusable SDKs, engineering automation and AI-integrated solutions. I focus on scalable, secure and maintainable software, combining hands-on development with technical leadership and automated quality assurance.
 
 ## Technical & leadership expertise
 
 | Area | Technologies and practices |
 | --- | --- |
-| Enterprise backend | Java 8/11/17/21, Spring Boot, Spring Framework, Hibernate/JPA, REST APIs, microservices, JBoss EAP, Red Hat AMQ |
 | Architecture | Distributed systems, modular design, SOLID, design patterns, multi-tenancy, reusable SDKs, API security |
 | Leadership & delivery | Technical design, code reviews, mentoring, technical recruitment, Agile/Scrum, stakeholder collaboration, release coordination |
-| Full-stack & cross-platform | Angular, React, TypeScript, JavaScript, Flutter, Dart, Kotlin, JavaFX |
-| Python & data | Python, FastAPI, SQLAlchemy, Alembic, SQL Server, MySQL, PostgreSQL |
+| Backend engineering | Java 8/11/17/21, Spring Boot, Spring Framework, Hibernate/JPA, Python, FastAPI, REST APIs, microservices, JBoss EAP, Red Hat AMQ |
+| Web development | Angular, React, TypeScript, JavaScript, Flutter |
+| Desktop development | JavaFX, KotlinFX, Kotlin, Flutter |
+| Mobile development | Flutter, Dart, Firebase |
+| Data & persistence | SQLAlchemy, Alembic, SQL Server, MySQL, PostgreSQL, SQLite |
 | Quality & automation | JUnit, Mockito, pytest, k6, SonarQube, Docker, Jenkins, GitHub Actions, GitLab CI/CD, Maven, Gradle |
 | Development tools | Git, IntelliJ IDEA, VS Code, Jira, Postman, Swagger/OpenAPI, Grafana, GitHub Copilot |
 | AI & research | Applied machine learning, computer vision, AI-assisted development; independent research into LLMs, agentic AI, RAG, MCP and context engineering |
@@ -91,7 +93,7 @@ University of Bedfordshire, UK
 
 ## Connect
 
-Open to Technical Lead, Lead Software Engineer and architecture-focused opportunities, international collaborations and contract engineering.
+Open to Lead Software Engineer, Technical Lead and Senior Software Engineer opportunities across backend, web, desktop, mobile and AI-integrated application development, as well as architecture-focused roles, international collaborations and contract engineering.
 
 [LinkedIn](https://www.linkedin.com/in/mrleanage/) · [GitHub](https://github.com/MrLeanage) 
 
